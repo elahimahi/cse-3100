@@ -58,10 +58,13 @@ export const PublicLayout: React.FC<PublicLayoutProps> = ({ children }) => {
               </ul>
             </div>
           </div>
-          <div className="border-t border-border-light dark:border-border-dark-dark pt-8 flex items-center justify-between">
+          <div className="border-t border-border-light dark:border-border-dark-dark pt-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <p className="text-sm text-text-secondary dark:text-text-dark-secondary">
               © 2024 Encrypt University. All rights reserved.
             </p>
+            <div className="text-sm text-text-secondary dark:text-text-dark-secondary">
+              <p>Email: <a href="mailto:fazle.cse.20230104053@aust.edu" className="text-brand-primary hover:underline">fazle.cse.20230104053@aust.edu</a></p>
+            </div>
           </div>
         </div>
       </footer>
